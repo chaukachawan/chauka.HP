@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>劇団ちゃうかちゃわん | 大阪大学公認演劇サークル</title>
+    <meta name="description" content="大阪大学公認演劇サークル「劇団ちゃうかちゃわん」の公式ホームページです。年5回のオリジナル脚本公演や新歓・体験稽古情報、団員・スタッフワーク紹介を掲載しています。">
+
+    <!-- Google Fonts (Noto Sans JP) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         ヘッダー・ナビゲーション
+    ========================== -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#home" class="site-logo">
+                劇団ちゃうかちゃわん
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#home">ホーム</a>
+                <a href="#next-stage">次回公演</a>
+                <a href="#about">新入生の方へ</a>
+                <a href="#members">団員紹介</a>
+                <a href="#staff">スタッフワーク</a>
+                <a href="#diary">稽古日誌</a>
+                <a href="#sns" class="nav-cta">SNS・お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================
+             HOME（ファーストビュー）
+        ========================== -->
+        <section id="home" class="hero-section">
+            <div class="hero-inner">
+                <div class="hero-header-visual">
+                    <img src="./images/home/header.png" alt="劇団ちゃうかちゃわん メインビジュアル">
+                </div>
+
+                <div class="hero-identity">
+                    <img src="./images/logo.jpeg" alt="劇団ちゃうかちゃわん ロゴ" class="hero-logo">
+                    <div class="hero-titles">
+                        <span class="hero-badge">大阪大学公認演劇サークル</span>
+                        <h1>劇団ちゃうかちゃわん</h1>
+                        <p class="hero-catchcopy">
+                            オリジナル脚本をもとに、<br>
+                            役者も裏方も全員が一丸となって演劇を作るサークル
+                        
+                            
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 目的別クイック導線（CTA） -->
+                <div class="hero-actions">
+                    <a href="https://chaukachawan.corich.co/chaukachawan38ki/yoyaku" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        🎟️ チケット予約はこちら
+                    </a>
+                    <a href="#next-stage" class="btn btn-secondary">
+                        🎭 次回公演情報を見る
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        🌸 新歓・入団案内はこちら
+                    </a>
+                </div>
+
+                <!-- YouTube紹介動画 -->
+                <div class="video-wrapper">
+                    <h2 class="sub-section-title">PV・紹介動画</h2>
+                    <div class="youtube-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/Z1iibgMuMAU?si=kZTx1H2rX-bc25au"
+                            title="劇団ちゃうかちゃわん紹介動画"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             次回公演
+        ========================== -->
+        <section id="next-stage" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>次回公演</h2>
+                    <p>NEXT PERFORMANCE</p>
+                </div>
+
+                <div class="performance-card">
+                    <div class="performance-flyer">
+                        <img
+                            src="./images/peformance/nextstage1.png"
+                            alt="次回公演のチラシ"
+                            class="performance-photo"
+                        >
+                    </div>
+                    
+                    <div class="performance-info-col">
+                        <span class="stage-tag">最新公演情報</span>
+                        <div id="performance-info">
+                            <!-- JSで公演情報を描画 -->
+                        </div>
+
+                        <div class="performance-cta-box">
+                            <a href="https://chaukachawan.corich.co/chaukachawan38ki/yoyaku" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                🎟️ チケット予約フォームへ進む
+                            </a>
+                        </div>
+
+                        <div class="performance-note">
+                            ※ご予約・最新情報は<a href="#sns">公式X・Instagram</a>でも随時ご案内しています。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             新入生の方へ
+        ========================== -->
+        <section id="about" class="section">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>新入生の方へ</h2>
+                    <p>FOR FRESHMEN &amp; ABOUT US</p>
+                </div>
+
+                <!-- ちゃうかちゃわんとは -->
+                <div class="content-block about-intro-card">
+                    <h3>ちゃうかちゃわんとは？</h3>
+                    <p>
+                        大阪大学公認の演劇サークルで、<strong>年５回オリジナル脚本</strong>を上演します！<br>
+                        学生劇団ならでは、脚本も役者もスタッフワークも自分たちで全部やるバイタリティと、<br>
+                        ３学年合わせて<strong>５０名を超える団員のワチャワチャさ</strong>がウリです！
+                    </p>
+                    <ul class="point-badges">
+                        <li>多くの人が演劇未経験スタート</li>
+                        <li>裏方のみの参加も大歓迎</li>
+                    </ul>
+                </div>
+
+                <!-- 新歓公演・体験稽古 -->
+                <div class="freshmen-events-grid">
+                    <div class="content-block event-announce-card">
+                        <span class="event-status">COMING SOON</span>
+                        <h3>新歓公演</h3>
+                        <div class="coming-soon-box">
+                            <p class="coming-soon-date">2027年3月下旬ごろ公開！</p>
+                            <p class="coming-soon-sub">新入生向けの特別公演を上演予定です。詳細はSNSでいち早くお知らせします！</p>
+                        </div>
+                    </div>
+
+                    <div class="content-block event-announce-card">
+                        <span class="event-status">COMING SOON</span>
+                        <h3>体験稽古</h3>
+                        <div class="coming-soon-box">
+                            <p class="coming-soon-date">2027年3月下旬ごろ公開！</p>
+                            <p class="coming-soon-sub">実際の稽古の雰囲気を体験できるワークショップを開催！持ち物不要・見学だけでも大歓迎です。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 年間スケジュール -->
+                <div class="content-block">
+                    <h3>年間スケジュール</h3>
+
+                    <h4 class="schedule-flow-heading">公演の流れ</h4>
+
+                    <div class="schedule-steps-grid">
+                        <!-- 脚本選考会 -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num">01</span>
+                                <h4>脚本選考会</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/kyakusen.JPG" alt="脚本選考会の様子">
+                            </div>
+                            <p class="schedule-desc">
+                                公演数か月前に次に打つ脚本を決めます。
+                                出された脚本の中から最も良いものを投票で決め、一番票を獲得した脚本が上演決定になります。
+                            </p>
+                        </div>
+
+                        <!-- 稽古 -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num">02</span>
+                                <h4>稽古</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/keiko.JPG" alt="稽古の様子">
+                            </div>
+                            <p class="schedule-desc">
+                                演出の指示に従い、発声、読み練、動きつけ、ワークショップ、ミニゲーム、通しなど、本番に向けて楽しく練習していきます。
+                            </p>
+                        </div>
+
+                        <!-- 仕込み -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num">03</span>
+                                <h4>仕込み・場当たり</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/shikomi.JPG" alt="舞台仕込みの様子">
+                            </div>
+                            <p class="schedule-desc">
+                                舞台班、照明班、幕班、音響班、映像班に分かれ、会場に舞台を作っていきます。舞台完成後は役者の動きと音響・照明・映像を合わせる「場当たり」を行います。
+                            </p>
+                        </div>
+
+                        <!-- 本番 -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num">04</span>
+                                <h4>本番</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/honban.png" alt="本番ステージの様子">
+                            </div>
+                            <p class="schedule-desc">
+                                実際にお客様を迎えて上演します。役者も裏方もみんなで一丸となって最高の作品をお届けします！
+                            </p>
+                        </div>
+                    </div>
+
+                    <h4 class="schedule-flow-heading" style="margin-top: 48px;">団員交流・イベント</h4>
+
+                    <div class="schedule-steps-grid">
+                        <!-- 合宿 -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num event-num">01</span>
+                                <h4>夏合宿</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/gassyuku2.JPG" alt="夏合宿の集合写真">
+                            </div>
+                            <p class="schedule-desc">
+                                9月に団員全員で2泊3日の合宿に行きます！観光やレクなどを沢山して、学年を超えて団員同士の仲を深めます。
+                            </p>
+                        </div>
+
+                        <!-- 遊び -->
+                        <div class="schedule-step">
+                            <div class="step-header">
+                                <span class="step-num event-num">02</span>
+                                <h4>季節のイベント・遊び</h4>
+                            </div>
+                            <div class="schedule-photo-box">
+                                <img src="./images/schedule/mochi.png" alt="餅つきイベントの様子">
+                            </div>
+                            <p class="schedule-desc">
+                                恒例行事以外にも、餅つき、花火、同期旅行、カラオケなど、公演期間外も団員同士でワイワイ遊んでいます！
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q&A -->
+                <div class="content-block">
+                    <h3>よくある質問</h3>
+
+                    <div class="qa-list">
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                演劇未経験でも大丈夫ですか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                もちろん大丈夫です！
+                            </p>
+                            <p class="qa-detail">
+                                サークルに所属している団員の9割が演劇未経験から始めています！発声や基礎から丁寧に練習するので安心してください。
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                裏方だけの参加はできますか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                可能です！
+                            </p>
+                            <p class="qa-detail">
+                                スタッフワークだけの参加の人も沢山いて、公演ごとに役割を選べるので裏方から入って後から役者にチャレンジする人もいます！
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                活動頻度はどれくらいですか？他のサークルとの兼部はできますか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                普段は週3〜4回（公演直前は週4〜5回）で、兼部もできます！
+                            </p>
+                            <p class="qa-detail">
+                                全ての稽古に来ないといけない訳ではなく、あらかじめ自分が行く稽古の日程を調整できるので、学業やバイトと両立できます！
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                新入生以外、途中からでも入れますか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                いつでも入団可能です！
+                            </p>
+                            <p class="qa-detail">
+                                夏・秋ごろから入った人や、2年生から新しく入った人もたくさん活躍しています！
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                阪大生以外も入れますか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                入れます！
+                            </p>
+                            <p class="qa-detail">
+                                ちゃうかちゃわんはインカレサークルなので、他大学の学生でも大歓迎です！
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                どうやって入団・見学を申し込んだらいいですか？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                メールまたは公式SNSのDMからお気軽にご連絡ください！
+                            </p>
+                            <p class="qa-detail">
+                                Gmail：<a href="mailto:chauka.osaka@gmail.com" class="inline-link">chauka.osaka@gmail.com</a> ／
+                                X：<a href="https://x.com/chaukachawan" target="_blank" rel="noopener noreferrer" class="inline-link">@chaukachawan</a> ／
+                                Instagram：<a href="https://www.instagram.com/chauka_chawan/" target="_blank" rel="noopener noreferrer" class="inline-link">@chauka_chawan</a>
+                            </p>
+                        </div>
+
+                        <div class="qa-item">
+                            <h4 class="qa-question">
+                                <span class="qa-badge q-badge">Q</span>
+                                他の劇団との違いは？
+                            </h4>
+                            <p class="qa-answer">
+                                <span class="qa-badge a-badge">A</span>
+                                大人数でワイワイとしたアットホームな雰囲気！
+                            </p>
+                            <p class="qa-detail">
+                                ちゃうかちゃわんは大勢で和気あいあいとしたムードがウリの劇団です。3学年合わせて50人前後いて、様々な個性や趣味を持つ人が集まっているところが魅力の一つです！
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             団員紹介
+        ========================== -->
+        <section id="members" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>団員紹介</h2>
+                    <p>MEMBERS</p>
+                </div>
+
+                <div class="members-grid">
+                    <div class="content-block member-card">
+                        <div class="member-title-row">
+                            <h3>37期</h3>
+                            <span class="generation-motto">- BAKUMORI -</span>
+                        </div>
+                        <div class="member-photo-box">
+                            <img src="./images/members/37th.jpg" alt="37期集合写真" class="member-photo">
+                        </div>
+                    </div>
+
+                    <div class="content-block member-card">
+                        <div class="member-title-row">
+                            <h3>38期</h3>
+                            <span class="generation-motto">- まあ一旦さ。よろぴっこりーん！ -</span>
+                        </div>
+                        <div class="member-photo-box">
+                            <img src="./images/members/38th.jpg" alt="38期集合写真" class="member-photo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             スタッフワーク紹介
+        ========================== -->
+        <section id="staff" class="section">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>スタッフワーク紹介</h2>
+                    <p>STAFF WORK</p>
+                </div>
+
+                <p class="section-intro">
+                    ちゃうかちゃわんには多くの部署が存在します！<br>
+                    公演ごとに好きな部署を選べるので、いろんな分野に挑戦できます。
+                </p>
+
+                <div class="staff-grid">
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/actor.jpg" alt="役者" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>役者</h3>
+                            <p class="staff-desc">舞台に立ち、演技をします！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>演じてみたい人は誰でも！多くの人が未経験から挑戦していきます。</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/stage.jpg" alt="舞台" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>舞台</h3>
+                            <p class="staff-desc">役者が演技をする場所（大道具・セット）を作る仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>もの作りが好きな人、とにかく大きな物を作りたい人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/script.JPG" alt="脚本・演出" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>脚本・演出</h3>
+                            <p class="staff-desc">登場人物のセリフから舞台上の演出まで、劇全体を方向づけていく仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>物語を考えるのが好きな人、面白いことを思いつくのが好きな人、自分の頭の中の世界を現実にしてみたい人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/sound.JPG" alt="音響" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>音響</h3>
+                            <p class="staff-desc">作品の世界観を作り上げるBGMや効果音を探し、本番で流すお仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>どんな人にもオススメ！自分の好きな音楽を舞台で流せちゃうかも・・・？</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/light.JPG" alt="照明" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>照明</h3>
+                            <p class="staff-desc">舞台を照らす照明を天井に吊り、光と色で空間を作るお仕事です！人の顔に光を当てても怒られない唯一の役職。</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>高いところに登ってみたい人。照明の色や動きを考えて舞台を彩りたい人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/movie.JPG" alt="映像" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>映像</h3>
+                            <p class="staff-desc">劇中映像やYouTubeに公開するPVなどを作る仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>動画編集、撮影、絵コンテなどに興味がある人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/choreography.JPG" alt="宣伝美術" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>宣伝美術</h3>
+                            <p class="staff-desc">公演のチラシやチケット、パンフレットなどを制作する仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>絵を描くのが好きな人、デザインに興味がある人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/costume.JPG" alt="衣装・メイク" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>衣装・メイク</h3>
+                            <p class="staff-desc">
+                                <strong>【メイク】</strong>団員の舞台メイクから特殊メイクを担当します。<br>
+                                <strong>【衣装】</strong>役に合わせた舞台衣装を収集・製作する部署です！
+                            </p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>衣装メイクに関心がある人、衣装メイクを考えたい・集めたい・作りたい人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/dance.JPG" alt="振付" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>振付</h3>
+                            <p class="staff-desc">劇中のダンスパフォーマンスの振付を作るお仕事です！</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>ダンスや身体表現が好きな人。自分の考えた振りを皆が踊ってくれると思うとワクワクするよ！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item">
+                        <div class="staff-photo-wrap"><img src="./images/staff/kodougu.JPG" alt="小道具" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>小道具</h3>
+                            <p class="staff-desc">役者が劇中で使う小道具を用意・製作するお仕事です！自分が作った小道具が舞台上で使われてる時はかなり誇らしげな気持ちになります。</p>
+                            <div class="staff-recommend">
+                                <span class="recommend-label">こんな人にオススメ</span>
+                                <p>コツコツ作業するのが得意な人！</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="staff-item staff-item-wide">
+                        <div class="staff-photo-wrap"><img src="./images/staff/other.JPG" alt="舞台監督・制作" class="staff-photo"></div>
+                        <div class="staff-body">
+                            <h3>舞台監督・制作</h3>
+                            <div class="dual-role-grid">
+                                <div>
+                                    <p class="staff-desc">
+                                        <strong>【舞台監督】</strong><br>
+                                        様々な部署と関わり、公演全体の活動を取りまとめるお仕事です！全体のスケジュール・進行管理を担います。
+                                    </p>
+                                    <div class="staff-recommend">
+                                        <span class="recommend-label">こんな人にオススメ</span>
+                                        <p>いろいろな部署の人と関わりたい人、事務処理を学びたい人、安全第一な人</p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="staff-desc">
+                                        <strong>【制作】</strong><br>
+                                        予約管理やSNSでのPR、公演当日のお客様のご案内など、劇団外部の目に触れる窓口全般に幅広く携わります！
+                                    </p>
+                                    <div class="staff-recommend">
+                                        <span class="recommend-label">こんな人にオススメ</span>
+                                        <p>SNS投稿に興味がある人、劇団内に留まらずさまざまな人と関わりたい人</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             稽古日誌
+        ========================== -->
+        <section id="diary" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>稽古日誌</h2>
+                    <p>DIARY</p>
+                </div>
+
+                <div class="diary-card">
+                    <p>
+                        日々の稽古の雰囲気や、団員たちのリアルな日常・活動記録をブログ形式で更新しています！<br>
+                        サークルの空気感を知りたい方はぜひ覗いてみてください。
+                    </p>
+                    <a href="https://www.tumlook.com/chaukachawan" class="external-link" target="_blank" rel="noopener noreferrer">
+                        稽古日誌を読む（外部サイト） →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             SNS・お問い合わせ
+        ========================== -->
+        <section id="sns" class="section">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>SNS・お問い合わせ</h2>
+                    <p>SOCIAL MEDIA &amp; CONTACT</p>
+                </div>
+
+                <p class="section-intro">
+                    公演の最新情報や新歓スケジュールはX・Instagramで発信中！<br>
+                    見学希望・入団相談・その他お問い合わせは各SNSのDMまたはメールへお気軽にどうぞ。
+                </p>
+
+                <div class="contact-bar">
+                    <a href="https://x.com/chaukachawan" target="_blank" rel="noopener noreferrer" class="sns-btn sns-x">
+                        X（@chaukachawan）をフォロー
+                    </a>
+                    <a href="https://www.instagram.com/chauka_chawan/" target="_blank" rel="noopener noreferrer" class="sns-btn sns-ig">
+                        Instagram（@chauka_chawan）を見る
+                    </a>
+                    <a href="mailto:chauka.osaka@gmail.com" class="sns-btn sns-mail">
+                        ✉️ メールで問い合わせる
+                    </a>
+                </div>
+
+                <!-- X -->
+                <div class="content-block">
+                    <div class="sns-block-header">
+                        <h3>X（旧Twitter）</h3>
+                        <a href="https://x.com/chaukachawan" target="_blank" rel="noopener noreferrer" class="sns-text-link">
+                            公式アカウントへ →
+                        </a>
+                    </div>
+
+                    <div class="sns-embed">
+                        <blockquote class="twitter-tweet">
+                            <a href="https://x.com/chaukachawan/status/2117645441106157784"></a>
+                        </blockquote>
+                        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+                    </div>
+                </div>
+
+                <!-- Instagram -->
+                <div class="content-block">
+                    <div class="sns-block-header">
+                        <h3>Instagram</h3>
+                        <a href="https://www.instagram.com/chauka_chawan/" target="_blank" rel="noopener noreferrer" class="sns-text-link">
+                            公式アカウントへ →
+                        </a>
+                    </div>
+
+                    <div class="sns-embed instagram-embed-list">
+                        <!-- 投稿1 -->
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Def_y8gHzd2/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:300px; padding:0; width:100%;">
+                            <div style="padding:16px;">
+                                <a href="https://www.instagram.com/p/Def_y8gHzd2/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank" rel="noopener noreferrer">
+                                    <div style="padding-top: 8px;">
+                                        <div style="color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-weight:550; line-height:18px;">この投稿をInstagramで見る</div>
+                                    </div>
+                                </a>
+                                <p style="color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; text-align:center;">
+                                    <a href="https://www.instagram.com/p/Def_y8gHzd2/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd; text-decoration:none;" target="_blank" rel="noopener noreferrer">大阪大学劇団ちゃうかちゃわん(@chauka_chawan)がシェアした投稿</a>
+                                </p>
+                            </div>
+                        </blockquote>
+
+                        <!-- 投稿2 -->
+                        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Dege_Vun-sM/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:300px; padding:0; width:100%;">
+                            <div style="padding:16px;">
+                                <a href="https://www.instagram.com/p/Dege_Vun-sM/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank" rel="noopener noreferrer">
+                                    <div style="padding-top: 8px;">
+                                        <div style="color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-weight:550; line-height:18px;">この投稿をInstagramで見る</div>
+                                    </div>
+                                </a>
+                                <p style="color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; text-align:center;">
+                                    <a href="https://www.instagram.com/p/Dege_Vun-sM/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd; text-decoration:none;" target="_blank" rel="noopener noreferrer">大阪大学劇団ちゃうかちゃわん(@chauka_chawan)がシェアした投稿</a>
+                                </p>
+                            </div>
+                        </blockquote>
+
+                        <script async src="https://www.instagram.com/embed.js"></script>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         フッター
+    ========================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p class="footer-title">大阪大学公認演劇サークル 劇団ちゃうかちゃわん</p>
+            <div class="footer-links">
+                <a href="#home">ホーム</a>
+                <a href="#next-stage">次回公演</a>
+                <a href="#about">新入生の方へ</a>
+                <a href="#members">団員紹介</a>
+                <a href="#staff">スタッフワーク</a>
+                <a href="#diary">稽古日誌</a>
+                <a href="#sns">SNS・お問い合わせ</a>
+            </div>
+            <p class="footer-copy">&copy; 劇団ちゃうかちゃわん All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/peformance.js"></script>
+</body>
+</html>
