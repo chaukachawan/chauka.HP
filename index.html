@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>劇団ちゃうかちゃわん | 大阪大学公認演劇サークル</title>
+    <meta name="description" content="大阪大学公認演劇サークル「劇団ちゃうかちゃわん」の公式ホームページです。年5回のオリジナル脚本公演や新歓・体験稽古情報、団員・スタッフワーク紹介を掲載しています。">
+
+    <!-- Google Fonts (Noto Sans JP) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         ヘッダー・常時表示タブ
+    ========================== -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="./index.html" class="site-logo">
+                劇団ちゃうかちゃわん
+            </a>
+
+            <nav class="nav" aria-label="メインナビゲーション">
+                <a href="./index.html" class="active">ホーム・次回公演</a>
+                <a href="./about.html">新入生の方へ・よくある質問</a>
+                <a href="./members.html">団員・スタッフワーク紹介</a>
+                <a href="./sns.html">SNS・お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================
+             HOME（ファーストビュー）
+        ========================== -->
+        <section id="home" class="hero-section">
+            <div class="hero-inner">
+                <div class="hero-header-visual">
+                    <img src="./images/home/header.png" alt="劇団ちゃうかちゃわん メインビジュアル">
+                </div>
+
+                <div class="hero-identity">
+                    <img src="./images/logo.jpeg" alt="劇団ちゃうかちゃわん ロゴ" class="hero-logo">
+                    <div class="hero-titles">
+                        <span class="hero-badge">大阪大学公認演劇サークル</span>
+                        <h1>劇団ちゃうかちゃわん</h1>
+                        <p class="hero-catchcopy">
+                            オリジナル脚本をもとに、<br>
+                            役者も裏方も全員が一丸となって演劇を作るサークル
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 目的別クイック導線（CTA） -->
+                <div class="hero-actions">
+                    <a href="https://chaukachawan.corich.co/chaukachawan38ki/yoyaku" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        🎟️ チケット予約はこちら
+                    </a>
+                    <a href="#next-stage" class="btn btn-secondary">
+                        🎭 次回公演情報を見る
+                    </a>
+                    <a href="./about.html" class="btn btn-secondary">
+                        🌸 新歓・入団案内はこちら
+                    </a>
+                </div>
+
+                <!-- YouTube紹介動画 -->
+                <div class="video-wrapper">
+                    <h2 class="sub-section-title">PV・紹介動画</h2>
+                    <div class="youtube-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/Z1iibgMuMAU?si=kZTx1H2rX-bc25au"
+                            title="劇団ちゃうかちゃわん紹介動画"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             次回公演
+        ========================== -->
+        <section id="next-stage" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>次回公演</h2>
+                    <p>NEXT PERFORMANCE</p>
+                    <p class="stage-notice">新人公演『インターセクション』は終演致しました。ご来場いただいた皆様、誠にありがとうございました。</p>
+                </div>
+
+                <div class="performance-card">
+                    <div class="performance-flyer">
+                        <img
+                            src="./images/peformance/nextstage1.png"
+                            alt="次回公演のチラシ"
+                            class="performance-photo"
+                        >
+                    </div>
+
+                    <div class="performance-info-col">
+                        <span class="stage-tag">最新公演情報</span>
+                        <div id="performance-info">
+                            <!-- JSで公演情報を描画 -->
+                        </div>
+
+                        <div class="performance-cta-box">
+                            <a href="https://chaukachawan.corich.co/chaukachawan38ki/yoyaku" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                🎟️ チケット予約フォームへ進む
+                            </a>
+                        </div>
+
+                        <div class="performance-note">
+                            ※ご予約・最新情報は<a href="./sns.html">公式X・Instagram</a>でも随時ご案内しています。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             他ページへの誘導
+        ========================== -->
+        <section class="page-guide-section">
+            <div class="section-inner">
+                <h2 class="page-guide-heading">他のページも見る</h2>
+                <div class="page-guide-grid">
+                    <a href="./about.html" class="page-guide-card">
+                        <span class="guide-tag">FRESHMEN &amp; Q&amp;A</span>
+                        <h3>新入生の方へ・よくある質問 →</h3>
+                        <p>サークルの特徴、新歓公演・体験稽古、年間スケジュール、よくある質問はこちら</p>
+                    </a>
+                    <a href="./members.html" class="page-guide-card">
+                        <span class="guide-tag">MEMBERS &amp; STAFF</span>
+                        <h3>団員・スタッフワーク紹介 →</h3>
+                        <p>37期・38期の集合写真や、11種類の部署・裏方仕事の紹介はこちら</p>
+                    </a>
+                    <a href="./sns.html" class="page-guide-card">
+                        <span class="guide-tag">SNS, DIARY &amp; CONTACT</span>
+                        <h3>SNS・お問い合わせ →</h3>
+                        <p>公式X・Instagram、稽古日誌、見学・入団相談の連絡先はこちら</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         フッター
+    ========================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p class="footer-title">大阪大学公認演劇サークル 劇団ちゃうかちゃわん</p>
+            <div class="footer-links">
+                <a href="./index.html">ホーム・次回公演</a>
+                <a href="./about.html">新入生の方へ・よくある質問</a>
+                <a href="./members.html">団員・スタッフワーク紹介</a>
+                <a href="./sns.html">SNS・お問い合わせ</a>
+            </div>
+            <p class="footer-copy">&copy; 劇団ちゃうかちゃわん All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/peformance.js"></script>
+</body>
+</html>
